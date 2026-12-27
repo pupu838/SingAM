@@ -1,0 +1,46 @@
+# Generated Python environment and runtime
+.bench/
+.venv/
+venv/
+runtime/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.log
+*.tmp
+*.bak
+results.txt
+*.lnk
+.singam-owned
+.cable-requested
+
+# Local device settings / credentials
+preferences.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+token.json
+
+# Installed model artifacts (downloaded by setup.ps1; retain on local disk)
+models/
+*.onnx
+*.ckpt
+*.pth
+*.safetensors
+
+# Generated packages and OS artifacts
+*.zip
+*.exe
+*.dll
+*.msi
+Thumbs.db
+.DS_Store
